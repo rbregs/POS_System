@@ -11,6 +11,7 @@ namespace POS_System.DatabaseConnection
         public DbSet<Category> Categories { get; set; }
         public DbSet<Customer> Customers { get; set; }
         public DbSet<Product> Products { get; set; }
+        public DbSet<PaymentMethod> PaymentMethods { get; set; }
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
             optionsBuilder.UseSqlServer(@"Server=(localdb)\MSSQLLocalDB;Database=InventorySystem;Trusted_Connection=True;TrustServerCertificate=True;");

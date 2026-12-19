@@ -9,5 +9,9 @@ namespace POS_System.Models
         public int CustomerId { get; set; }
         public DateTime SaleDate { get; set; }
         public decimal TotalSale { get; set; }
+
+
+        public User User { get; set; } = null!;
+        public Customer? Customer { get; set; }
     }
 }
